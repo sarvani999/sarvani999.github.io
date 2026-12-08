@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarvani Kala | Software Developer &amp; AI Systems Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Kala Venkata Naga Sai Sarvani — B.Tech IT undergraduate skilled in Java, Python, Data Structures, SQL, Web Development, and Multi-Agent AI systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Sarvani Kala Home">
+        <span class="brand-mark">SK</span>
+        <span class="brand-text">Sarvani<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Internship</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Connect</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>B.Tech IT Undergraduate · Open to Software &amp; AI Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hi, I'm</span>
+            <span class="hero-name">Kala Venkata Naga Sai <span class="gradient-text">Sarvani</span></span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Software Developer &amp; Multi-Agent AI Builder crafting reliable backend systems,
+            clean OOP architectures, and RAG-powered applications with
+            <strong>Java</strong>, <strong>Python</strong>, and <strong>SQL</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Featured Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://github.com/sarvani999"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sarvani-kala-80a73a321"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://leetcode.com/u/sarvani26/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span class="mono-badge">LC</span>
+              <span>LeetCode</span>
+            </a>
+            <a
+              href="https://www.codechef.com/users/sarvani026"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span class="mono-badge">CC</span>
+              <span>CodeChef</span>
+            </a>
+            <a
+              href="https://www.hackerrank.com/profile/sarvanikala"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >
+              <span class="mono-badge">HR</span>
+              <span>HackerRank</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual: Developer Spec Card -->
+        <aside class="hero-card-wrap reveal" aria-label="Developer Snapshot">
+          <div class="spec-card glass-card">
+            <div class="spec-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="spec-filename">sarvani.profile.json</span>
+              <span class="spec-badge">Active</span>
+            </div>
+
+            <div class="spec-code">
+              <div class="code-line"><span class="c-punct">{</span></div>
+              <div class="code-line indent-1">
+                <span class="c-key">"education"</span>: <span class="c-str">"B.Tech IT @ SVECW"</span>,
+              </div>
+              <div class="code-line indent-1">
+                <span class="c-key">"cgpa"</span>: <span class="c-num">7.49</span>,
+              </div>
+              <div class="code-line indent-1">
+                <span class="c-key">"primaryLanguage"</span>: <span class="c-str">"Java"</span>,
+              </div>
+              <div class="code-line indent-1">
+                <span class="c-key">"focusAreas"</span>: [
+              </div>
+              <div class="code-line indent-2">
+                <span class="c-str">"OOP &amp; Data Structures"</span>,
+              </div>
+              <div class="code-line indent-2">
+                <span class="c-str">"Multi-Agent AI &amp; RAG"</span>,
+              </div>
+              <div class="code-line indent-2">
+                <span class="c-str">"FastAPI &amp; PostgreSQL"</span>
+              </div>
+              <div class="code-line indent-1">],</div>
+              <div class="code-line indent-1">
+                <span class="c-key">"internship"</span>: <span class="c-str">"Infosys Springboard 7.0"</span>
+              </div>
+              <div class="code-line"><span class="c-punct">}</span></div>
+            </div>
+
+            <div class="spec-metrics">
+              <div class="metric-item">
+                <span class="metric-value">&lt; 1.2s</span>
+                <span class="metric-label">FinAudit.AI Latency</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">90%+</span>
+                <span class="metric-label">SSC &amp; Inter Score</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">3+</span>
+                <span class="metric-label">Core Projects</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / Overview</span>
+          <h2 class="section-title">About &amp; Education</h2>
+          <p class="section-subtitle">
+            Building a strong engineering foundation across core computer science, backend systems, and practical AI applications.
+          </p>
+        </div>
+
+        <div class="bento-about">
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3>Career Objective</h3>
+            <p class="about-copy">
+              B.Tech undergraduate in Information Technology with a solid foundation in
+              <strong>Java</strong>, <strong>Python</strong>, <strong>Data Structures</strong>,
+              <strong>SQL</strong>, and <strong>Web Development</strong>. Seeking software development
+              opportunities to apply problem-solving, object-oriented programming, and database
+              engineering skills to impactful real-world products.
+            </p>
+
+            <div class="coursework-block">
+              <h4>Relevant Coursework</h4>
+              <div class="pill-list">
+                <span class="pill">C Programming</span>
+                <span class="pill">Data Structures &amp; Algorithms</span>
+                <span class="pill">Database Management Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card education-card reveal">
+            <div class="card-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Academic Journey</h3>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>Shri Vishnu Engineering College for Women</h4>
+                    <span class="timeline-date">Present</span>
+                  </div>
+                  <p class="timeline-degree">B.Tech in Information Technology</p>
+                  <div class="timeline-meta">
+                    <span class="score-badge">CGPA: 7.49</span>
+                    <span>Kovvada, Bhimavaram</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>Sasi Junior College</h4>
+                    <span class="timeline-date">March 2024</span>
+                  </div>
+                  <p class="timeline-degree">Intermediate Education (MPC Stream)</p>
+                  <div class="timeline-meta">
+                    <span class="score-badge">90.03%</span>
+                    <span>Tanuku, Andhra Pradesh</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>Roots School Of Essential Faculties</h4>
+                    <span class="timeline-date">May 2022</span>
+                  </div>
+                  <p class="timeline-degree">Secondary Education (SSC)</p>
+                  <div class="timeline-meta">
+                    <span class="score-badge">91.00%</span>
+                    <span>Tanuku, Andhra Pradesh</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Internship Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Experience</span>
+          <h2 class="section-title">Internship</h2>
+          <p class="section-subtitle">
+            Applied AI engineering and collaborative full-stack development in a structured industry internship program.
+          </p>
+        </div>
+
+        <article class="glass-card internship-card reveal">
+          <div class="internship-header">
+            <div>
+              <span class="org-pill">Infosys Springboard · Virtual Internship 7.0</span>
+              <h3>AI Customer Support Coaching Assistant</h3>
+            </div>
+            <span class="year-badge">Completed 2026</span>
+          </div>
+
+          <div class="internship-body">
+            <ul class="feature-list">
+              <li>
+                Worked on an <strong>AI Customer Support Coaching Assistant</strong> as part of the virtual internship capstone project.
+              </li>
+              <li>
+                Contributed to the <strong>Knowledge Base module</strong> and <strong>frontend/UI development</strong> for the application.
+              </li>
+              <li>
+                Gained hands-on exposure to <strong>RAG-based knowledge retrieval</strong>, AI-assisted support workflows, and collaborative project development.
+              </li>
+            </ul>
+
+            <div class="internship-tags">
+              <span class="tech-tag">RAG Knowledge Retrieval</span>
+              <span class="tech-tag">Knowledge Base Module</span>
+              <span class="tech-tag">Frontend / UI Development</span>
+              <span class="tech-tag">AI Support Workflows</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Projects</span>
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Featured Engineering Work</h2>
+              <p class="section-subtitle">
+                From autonomous multi-agent compliance engines to modular Java OOP systems and interactive Python games.
+              </p>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+              <button class="filter-btn active" data-filter="all" type="button">All</button>
+              <button class="filter-btn" data-filter="ai" type="button">AI &amp; Backend</button>
+              <button class="filter-btn" data-filter="java" type="button">Java &amp; OOP</button>
+              <button class="filter-btn" data-filter="python" type="button">Python &amp; UI</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Flagship Project: FinAudit.AI -->
+          <article class="glass-card project-card project-featured reveal" data-category="ai">
+            <div class="featured-grid">
+              <div class="featured-info">
+                <div class="project-top-meta">
+                  <span class="featured-badge">Flagship Multi-Agent System</span>
+                  <a
+                    href="https://github.com/sarvani999/finaudit-ai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="repo-link"
+                  >
+                    <span>github.com/sarvani999/finaudit-ai</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+
+                <h3>FinAudit.AI — Autonomous Financial Compliance &amp; Audit Copilot</h3>
+                <p class="project-summary">
+                  Enterprise multi-agent B2B invoice auditing system built with LangGraph and FastAPI,
+                  delivering deterministic compliance checks and grounded RAG policy verification in
+                  under <strong>1.2 seconds</strong>.
+                </p>
+
+                <ul class="feature-list compact">
+                  <li>
+                    Orchestrated <strong>Document Parser</strong>, <strong>Policy RAG</strong>, and
+                    <strong>Compliance Agents</strong> via LangGraph.
+                  </li>
+                  <li>
+                    Engineered <strong>Human-in-the-Loop (HITL)</strong> state pausing with
+                    <code>interrupt()</code> for high-risk breaches (e.g., requisitions &gt;50L lacking PO).
+                  </li>
+                  <li>
+                    Grounded policy rules using <strong>FastEmbed</strong> + <strong>Neon PostgreSQL (pgvector)</strong>, eliminating hallucinations.
+                  </li>
+                  <li>
+                    Enforced strict <strong>Pydantic v2</strong> contracts validating <strong>15-digit GSTINs</strong>, INR thresholds, and PostgreSQL audit trails.
+                  </li>
+                </ul>
+
+                <div class="tech-stack">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">FastAPI</span>
+                  <span class="tech-tag">LangGraph</span>
+                  <span class="tech-tag">Neon PostgreSQL (pgvector)</span>
+                  <span class="tech-tag">Groq 120B</span>
+                  <span class="tech-tag">Pydantic v2</span>
+                  <span class="tech-tag">FastEmbed</span>
+                </div>
+              </div>
+
+              <!-- Interactive Architecture Explorer -->
+              <div class="pipeline-box" aria-label="FinAudit.AI Interactive Architecture">
+                <div class="pipeline-header">
+                  <span class="pipeline-title">Multi-Agent Execution Flow</span>
+                  <span class="pipeline-hint">Click a node to inspect</span>
+                </div>
+
+                <div class="pipeline-steps" role="tablist">
+                  <button class="pipeline-node active" data-step="0" type="button">
+                    <span class="node-num">01</span>
+                    <span class="node-name">Document Parser</span>
+                  </button>
+                  <button class="pipeline-node" data-step="1" type="button">
+                    <span class="node-num">02</span>
+                    <span class="node-name">Policy RAG</span>
+                  </button>
+                  <button class="pipeline-node" data-step="2" type="button">
+                    <span class="node-num">03</span>
+                    <span class="node-name">Compliance Agent</span>
+                  </button>
+                  <button class="pipeline-node" data-step="3" type="button">
+                    <span class="node-num">04</span>
+                    <span class="node-name">HITL interrupt()</span>
+                  </button>
+                  <button class="pipeline-node" data-step="4" type="button">
+                    <span class="node-num">05</span>
+                    <span class="node-name">Audit Ledger</span>
+                  </button>
+                </div>
+
+                <div class="pipeline-detail" id="pipelineDetail">
+                  <div class="detail-badge">Stage 01 · Extraction &amp; Validation</div>
+                  <h4>Document Parser Agent</h4>
+                  <p>
+                    Extracts structured B2B invoice fields under strict Pydantic v2 schemas,
+                    validating 15-digit GSTIN formats and Indian Rupee threshold values before downstream routing.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Basic ATM -->
+          <article class="glass-card project-card reveal" data-category="java">
+            <div class="project-card-header">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                  <line x1="2" y1="10" x2="22" y2="10"></line>
+                </svg>
+              </div>
+              <a
+                href="https://github.com/sarvani999/ATM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <h3>Basic ATM System</h3>
+            <p class="project-summary">
+              Console-based banking simulation engineered with modular Java object-oriented principles for reliable account operations.
+            </p>
+
+            <ul class="feature-list compact">
+              <li>Authentication, balance management, withdrawals, and deposits.</li>
+              <li>Edge-case handling for invalid PIN attempts and insufficient account balance.</li>
+              <li>Modular Java methods reducing redundancy and boosting maintainability.</li>
+            </ul>
+
+            <div class="tech-stack">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">Exception &amp; Flow Control</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Glow Tiles Game -->
+          <article class="glass-card project-card reveal" data-category="python">
+            <div class="project-card-header">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+              </div>
+              <a
+                href="https://github.com/sarvani999/Tiles-game"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <h3>Glow Tiles Game</h3>
+            <p class="project-summary">
+              Interactive visual memory game built with Python and Pygame featuring responsive grid layouts, animations, and score progression.
+            </p>
+
+            <ul class="feature-list compact">
+              <li>Tile-based grid system with dynamic positioning, spacing, and input handling.</li>
+              <li>Pattern recognition mechanics paired with smooth visual glow animations.</li>
+              <li>Real-time score tracking supporting progressive game flow.</li>
+            </ul>
+
+            <div class="tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pygame</span>
+              <span class="tech-tag">2D UI &amp; Animation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Coding Profiles Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Toolkit</span>
+          <h2 class="section-title">Technical Skills &amp; Coding Profiles</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, CS fundamentals, and competitive programming platforms where I sharpen problem-solving.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-group reveal">
+            <div class="skill-group-head">
+              <span class="skill-emoji" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill primary-skill">Java <small>(Primary)</small></span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">C</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group reveal">
+            <div class="skill-group-head">
+              <span class="skill-emoji" aria-hidden="true">{}</span>
+              <h3>Web Technologies</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group reveal">
+            <div class="skill-group-head">
+              <span class="skill-emoji" aria-hidden="true">db</span>
+              <h3>CS Fundamentals</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">Object-Oriented Programming</span>
+              <span class="skill-pill">Data Structures</span>
+              <span class="skill-pill">Algorithms</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group reveal">
+            <div class="skill-group-head">
+              <span class="skill-emoji" aria-hidden="true">git</span>
+              <h3>Developer Tools</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Eclipse</span>
+              <span class="skill-pill">Google Colab</span>
+              <span class="skill-pill">Jupyter Notebook</span>
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coding Profiles -->
+        <div class="profiles-strip reveal">
+          <a
+            href="https://github.com/sarvani999"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card profile-card"
+          >
+            <div class="profile-platform">GitHub</div>
+            <div class="profile-handle">@sarvani999</div>
+            <div class="profile-action">Repositories &amp; Code &rarr;</div>
+          </a>
+
+          <a
+            href="https://leetcode.com/u/sarvani26/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card profile-card"
+          >
+            <div class="profile-platform">LeetCode</div>
+            <div class="profile-handle">@sarvani26</div>
+            <div class="profile-action">DSA Practice &rarr;</div>
+          </a>
+
+          <a
+            href="https://www.codechef.com/users/sarvani026"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card profile-card"
+          >
+            <div class="profile-platform">CodeChef</div>
+            <div class="profile-handle">@sarvani026</div>
+            <div class="profile-action">Competitive Coding &rarr;</div>
+          </a>
+
+          <a
+            href="https://www.hackerrank.com/profile/sarvanikala"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card profile-card"
+          >
+            <div class="profile-platform">HackerRank</div>
+            <div class="profile-handle">@sarvanikala</div>
+            <div class="profile-action">Problem Solving &rarr;</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Recognition</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="glass-card credential-card reveal">
+            <h3>Certifications</h3>
+            <ul class="credential-list">
+              <li>
+                <div class="cred-dot"></div>
+                <div>
+                  <strong>Java Programming Fundamentals</strong>
+                  <span>Infosys Springboard · Oct 2025</span>
+                </div>
+              </li>
+              <li>
+                <div class="cred-dot"></div>
+                <div>
+                  <strong>Object Oriented Programming through Java</strong>
+                  <span>Core Java &amp; OOP Principles</span>
+                </div>
+              </li>
+              <li>
+                <div class="cred-dot"></div>
+                <div>
+                  <strong>Python Programming</strong>
+                  <span>Scripting &amp; Application Logic</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="glass-card credential-card reveal">
+            <h3>Hackathons &amp; Achievements</h3>
+            <ul class="credential-list">
+              <li>
+                <div class="cred-dot accent"></div>
+                <div>
+                  <strong>Smart India Hackathon (SIH) Internal Hackathon</strong>
+                  <span>Participated and worked on an innovation-focused problem statement.</span>
+                </div>
+              </li>
+              <li>
+                <div class="cred-dot accent"></div>
+                <div>
+                  <strong>EY Techathon 6.0</strong>
+                  <span>Actively participated, strengthening collaborative thinking and problem-solving skills.</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="section-tag">06 / Get in Touch</span>
+            <h2>Let's Build Something Meaningful</h2>
+            <p>
+              I'm actively looking for software engineering internships, entry-level developer roles,
+              and collaborative tech projects. Feel free to reach out directly.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:sarvanikala@gmail.com" class="contact-link">sarvanikala@gmail.com</a>
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy="sarvanikala@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+918978182617" class="contact-link">+91 8978182617</a>
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy="+91 8978182617"
+                    aria-label="Copy phone number"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-static">Bhimavaram / Tanuku, Andhra Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Recruiter / Collaborator Name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about the role, project, or opportunity..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message via Email Client</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Kala Venkata Naga Sai Sarvani. Crafted with precision.</p>
+      <div class="footer-links">
+        <a href="https://github.com/sarvani999" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sarvani-kala-80a73a321" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:sarvanikala@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
